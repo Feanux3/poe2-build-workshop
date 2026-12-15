@@ -33,7 +33,7 @@ Check `claude mcp get poe2brain` and open `/mcp` in Claude Code. Reconnect or re
 
 ## Check the workflow
 
-- **Game data and build imports.** Call `poe2_status`, inspect the gem Eviscerate, then load `examples/training.xml` with `poe2_pob_load` into the `setup_check` slot. Supply the actual absolute path. Inspect its stats or audit. The fixture is a synthetic level 70 Master at Arms with a plain sword.
+- **Game data and build imports.** Call `poe2_status`, inspect the gem Eviscerate, then load `examples/training.xml` with `poe2_pob_load` into the `setup_check` slot. Supply the actual absolute path. Inspect its stats or audit. The fixture is a synthetic level 70 Master at Arms with a plain sword. Compare the source skill with the calculated skill. An older PoB runtime can import the character and still report an unconfirmed skill. In that case, use the Live result below for the damage check.
 - **Solved Exile Live.** Run the commands below. Read the JSON and confirm it says Live, selects Eviscerate and gives a numeric hit DPS. Review its warnings. The shortcut should open the Live tree. Keep the JSON and XML together for actual character work.
 - **Trade.** Determine the player's current league. Use `poe2_trade_link` for a ring with life under the stated budget and request a live sample. Verify that the link opens the correct league on the official Trade2 site. When only the query URL is available, say so and save the search as a fallback.
 - **Crafting.** Use `poe2_craft_odds` or `poe2_craft_plan` on a level 80 Stellar Amulet with life and fire resistance as targets. Confirm the tool identifies the base and reports modelled odds or costs. Use fresh exchange prices for a player's purchase decision.
