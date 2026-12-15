@@ -1,0 +1,9 @@
+[project]
+name = "poe2-build-workshop"
+version = "0.1.0"
+description = "Claude Code workspace for PoE2 gear, crafting and build comparisons"
+requires-python = ">=3.12,<3.15"
+dependencies = ["playwright>=1.55,<2"]
+
+[tool.uv]
+package = false

@@ -1,0 +1,8 @@
+/.venv/
+/.local/
+/characters/
+__pycache__/
+.env
+.env.*
+.claude/settings.local.json
+/examples/*.url
